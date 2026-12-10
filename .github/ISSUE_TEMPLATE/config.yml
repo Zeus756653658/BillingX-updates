@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ZBigHype Email Support
+    url: mailto:support@zbighype.com
+    about: Direct email support for licensing, setup, or urgent billing help
+  - name: Billing X Releases
+    url: https://github.com/Zeus756653658/BillingX-updates/releases
+    about: Download the latest Billing X installer and release notes

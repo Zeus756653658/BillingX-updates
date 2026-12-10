@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest a new feature or improvement for Billing X
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **Billing X** even better? Share it with the **ZBigHype** team below!
+  - type: input
+    id: summary
+    attributes:
+      label: Short Summary
+      placeholder: "e.g. Add WhatsApp PDF invoice auto-send"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Tell us how you would use this feature in daily billing.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Proposed Solution / Additional Context
+      description: Any mockups, printer specs, or GST format details.

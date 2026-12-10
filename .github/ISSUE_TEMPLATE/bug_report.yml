@@ -1,0 +1,63 @@
+name: Bug Report
+description: Report a bug, crash, or printing/GST issue in Billing X
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue in **Billing X** (by ZBigHype)! Please fill out the details below so we can reproduce and fix it quickly.
+  - type: input
+    id: version
+    attributes:
+      label: Billing X Version
+      description: Check Settings -> Software Info or Help -> About
+      placeholder: "e.g. v2.3.6 / v2.5.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected Area
+      options:
+        - Billing / POS
+        - GST Reports / Tax Calculation
+        - Thermal / A4 PDF Printing
+        - Inventory / Stock
+        - Cloud Backup / Sync
+        - Auto-Updater / Installer
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug or error message.
+      placeholder: "Describe what you expected vs. what actually happened..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How can we trigger this issue?
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See error
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or Crash Logs (Optional)
+      description: Paste any error traceback or drag & drop screenshots here.
